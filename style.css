@@ -1,0 +1,70 @@
+/* Colours are named once and follow the reader's light or dark setting. */
+:root {
+  --bg-l: #f7f8fa; --bg-d: #17181c;
+  --text-l: #1c1e23; --text-d: #eceef2;
+  --soft-l: #545a66; --soft-d: #a9afbb;
+  --line-l: #dcdfe5; --line-d: #31343b;
+  --link-l: #0a5fc2; --link-d: #7ab8ff;
+  --bg: var(--bg-l); --text: var(--text-l); --soft: var(--soft-l); --line: var(--line-l); --link: var(--link-l);
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: var(--bg-d); --text: var(--text-d); --soft: var(--soft-d); --line: var(--line-d); --link: var(--link-d); }
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1.5rem; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.65; overflow-wrap: break-word; }
+a { color: var(--link); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 3px; }
+.skip { position: absolute; left: 1rem; top: -4rem; background: var(--bg); padding: 0.5rem 1rem; }
+.skip:focus { top: 1rem; }
+header, main, footer { max-width: 66rem; margin-inline: auto; padding-inline: clamp(1.125rem, 4vw, 2.5rem); }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 2rem; padding-block: 1.5rem; }
+.brand { display: inline-flex; align-items: center; gap: 0.7rem; color: var(--text); font-weight: 600; font-size: 1.125rem; text-decoration: none; }
+.brand img { width: 2.25rem; height: 2.25rem; }
+header nav { display: flex; gap: 1.5rem; }
+header nav a { color: var(--soft); text-decoration: none; padding-block: 0.35rem; }
+header nav a:hover { color: var(--text); }
+header nav a[aria-current] { color: var(--text); box-shadow: 0 2px 0 var(--link); }
+h1, h2, h3 { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; line-height: 1.2; text-wrap: balance; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2rem, 1.5rem + 2.2vw, 3rem); margin: 2.5rem 0 0.75rem; }
+h2 { font-size: 1.5rem; margin: 3rem 0 0.75rem; }
+h3 { font-size: 1.0625rem; margin: 1.75rem 0 0.25rem; }
+p, ul, ol { margin: 0 0 1rem; max-width: 64ch; }
+p, li { text-wrap: pretty; }
+ul, ol { padding-inline-start: 1.3rem; }
+li { margin-bottom: 0.45rem; }
+li::marker { color: var(--soft); }
+.date { color: var(--soft); }
+.lead { font-size: 1.1875rem; line-height: 1.6; }
+.doc { padding-bottom: 2rem; }
+.toc ol { list-style: none; padding: 0; margin: 0; }
+.toc li { margin: 0; }
+.toc a { display: block; padding: 0.3rem 0; color: var(--soft); text-decoration: none; font-size: 0.9375rem; line-height: 1.4; }
+.toc a:hover { color: var(--text); }
+.toc h2 { font-size: 0.9375rem; margin: 0 0 0.4rem; letter-spacing: 0; }
+@media (min-width: 62rem) {
+  .doc { display: grid; grid-template-columns: minmax(0, 1fr) 14rem; column-gap: 4.5rem; align-items: start; }
+  .toc { order: 2; position: sticky; top: 2rem; margin-top: 3rem; }
+}
+@media (max-width: 61.99rem) { .toc { border-block: 1px solid var(--line); padding-block: 1rem; margin-top: 1.5rem; } }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0 1.5rem; font-size: 1rem; line-height: 1.5; }
+th, td { text-align: start; vertical-align: top; padding: 0.8rem 1.25rem 0.8rem 0; border-bottom: 1px solid var(--line); }
+thead th { color: var(--soft); font-weight: 600; font-size: 0.9375rem; }
+tbody th { font-weight: 600; width: 27%; }
+@media (max-width: 40rem) {
+  thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  tbody, tr, th, td { display: block; width: auto !important; }
+  tr { border-bottom: 1px solid var(--line); padding-block: 0.8rem; }
+  th, td { border: 0; padding: 0.1rem 0; }
+  td[data-name]::before { content: attr(data-name) ": "; color: var(--soft); }
+}
+footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 0.9375rem; padding-block: 1.5rem 3rem; margin-top: 3rem; }
+.home { min-height: 60vh; }
+.home ul { list-style: none; padding: 0; margin-top: 2rem; }
+.home li { border-top: 1px solid var(--line); margin: 0; padding-block: 1.1rem; }
+.home li a { font-size: 1.25rem; font-weight: 600; }
+.home li span { display: block; color: var(--soft); }
+@media print { :root { --bg: #fff; --text: #000; --soft: #333; --line: #bbb; --link: #000; } .toc, header nav, .skip { display: none; } .doc { display: block; } }
