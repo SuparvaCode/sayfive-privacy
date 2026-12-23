@@ -1,6 +1,6 @@
-# SayFive: privacy and terms
+# SayFive
 
-The privacy policy and terms of use of SayFive, a Windows app that listens to you and works your PC.
+The website of SayFive, a Windows app that listens to you and works your PC. The installer is under Releases. The source code of the app is not here.
 
 - [Privacy policy](https://suparvacode.github.io/sayfive-privacy/privacy.html)
 - [Terms of use](https://suparvacode.github.io/sayfive-privacy/terms.html)

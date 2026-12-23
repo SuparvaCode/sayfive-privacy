@@ -5,61 +5,97 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>SayFive privacy policy</title>
-<meta name="description" content="What SayFive sends, to whom, and what stays on your PC.">
+<meta name="description" content="What SayFive sends, to whom, what the live voice providers do with it, and what stays on your PC.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#text">Skip to the text</a>
-<header><a class="brand" href="./"><img src="icon.png" alt="" width="36" height="36">SayFive</a><nav aria-label="Pages"><a href="privacy.html" aria-current=page>Privacy</a><a href="terms.html">Terms</a></nav></header>
+<header><a class="brand" href="./"><img src="icon.png" alt="" width="36" height="36">SayFive</a><nav aria-label="Pages"><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a></nav></header>
 <main class="doc" id="text">
-<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ol><li><a href="#what-leaves-your-pc">What leaves your PC</a></li><li><a href="#the-providers-you-choose">The providers you choose</a></li><li><a href="#what-stays-on-your-pc">What stays on your PC</a></li><li><a href="#camera-and-faces">Camera and faces</a></li><li><a href="#deleting-your-data">Deleting your data</a></li><li><a href="#permissions-in-windows">Permissions in Windows</a></li><li><a href="#children">Children</a></li><li><a href="#this-website">This website</a></li><li><a href="#changes-and-questions">Changes and questions</a></li></ol></nav>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ol><li><a href="#what-leaves-your-pc">What leaves your PC</a></li><li><a href="#the-parts-a-provider-can-have">The parts a provider can have</a></li><li><a href="#live-voice-providers">Live voice providers</a></li><li><a href="#all-providers">All providers</a></li><li><a href="#what-stays-on-your-pc">What stays on your PC</a></li><li><a href="#camera-and-faces">Camera and faces</a></li><li><a href="#deleting-your-data">Deleting your data</a></li><li><a href="#updates">Updates</a></li><li><a href="#permissions-in-windows">Permissions in Windows</a></li><li><a href="#age">Age</a></li><li><a href="#this-website">This website</a></li><li><a href="#changes-and-questions">Changes and questions</a></li></ol></nav>
 <article>
 <h1>Privacy policy</h1>
-<p class="date">In effect since <time datetime="2026-12-23">December 23, 2026</time></p>
-<p class="lead">SayFive is a Windows app that listens to you and works your PC. It has no server, no user account and no tracking. SuparvaCode, who makes SayFive, does not receive your voice, your screen, your keys or anything you do with it.</p>
-<p>To work, SayFive has to send things to AI providers. You choose them, you connect them with your own key or sign-in, and the data goes straight from your PC to them. This page says exactly what that is.</p>
-
+<p class="date">In effect since <time datetime="2026-12-24">December 24, 2026</time>. Applies to SayFive 5.3 and newer.</p>
+<p class="lead">SayFive is a Windows app that listens to you and works your PC. It has no server, no user account, no advertising and no tracking. SuparvaCode, who makes SayFive, does not receive your voice, your screen, your keys or anything you do with it.</p>
+<p>To work, SayFive has to send things to AI providers. You choose them and connect them with your own key or sign-in, and the data goes straight from your PC to them over an encrypted connection. This page says exactly what that is.</p>
 <h2 id="what-leaves-your-pc">What leaves your PC</h2>
 <table>
-<thead><tr><th scope="col">What</th><th scope="col">When</th><th scope="col">Where it goes</th></tr></thead>
+<thead><tr><th scope="col">What</th><th scope="col">When</th><th scope="col">Goes to</th></tr></thead>
 <tbody>
 <tr><th scope="row">Your voice</th><td data-name="When">While the microphone is on. With "Keep listening" it stays on until you turn it off. During a task you started by voice it stays on unless you turn off "Listen while working".</td><td data-name="Goes to">Your live model provider</td></tr>
-<tr><th scope="row">Pictures of your screen</th><td data-name="When">While a task runs, and when you ask about the screen or give a one-step command</td><td data-name="Goes to">Your working model provider. For questions and one-step commands also your live model provider, unless that is xAI.</td></tr>
-<tr><th scope="row">Text around your work</th><td data-name="When">With each request: names of open windows, buttons and fields, text near your cursor, your last requests, and what you wrote under "About you"</td><td data-name="Goes to">Both providers</td></tr>
+<tr><th scope="row">Pictures of your screen</th><td data-name="When">While a task runs, and when you ask about the screen or give a one-step command</td><td data-name="Goes to">Your working model provider. For questions and one-step commands also your live model provider, if its model can see pictures.</td></tr>
+<tr><th scope="row">Text around your work</th><td data-name="When">With each request: names of open windows, buttons and fields, text near your cursor, your last requests, and what you wrote under "About you"</td><td data-name="Goes to">Your live and working model providers</td></tr>
 <tr><th scope="row">Things SayFive remembers</th><td data-name="When">When a saved fact or an earlier result fits the task</td><td data-name="Goes to">Your working model provider</td></tr>
 <tr><th scope="row">Camera pictures</th><td data-name="When">Only while SayFive's camera window is open on your screen</td><td data-name="Goes to">Your working model provider, and your live model provider when you ask about the picture</td></tr>
-<tr><th scope="row">Web pages and searches</th><td data-name="When">When you ask SayFive to look something up</td><td data-name="Goes to">The websites themselves, which see your internet address as with any visit. The page text then goes to a model provider to be summed up.</td></tr>
+<tr><th scope="row">Web pages and searches</th><td data-name="When">When you ask SayFive to look something up</td><td data-name="Goes to">The websites themselves, which see your internet address as with any visit. The page text then goes to your working model provider or your backup provider to be summed up.</td></tr>
 <tr><th scope="row">Picture searches</th><td data-name="When">When you ask for a photo</td><td data-name="Goes to">Wikipedia, Wikimedia Commons and Openverse</td></tr>
+<tr><th scope="row">Checking for updates</th><td data-name="When">Only when you press "Check now" in Settings, About</td><td data-name="Goes to">GitHub, which sees your internet address. Nothing about you or your use is sent.</td></tr>
 </tbody>
 </table>
 <p>A picture of your screen shows whatever is on it, including private messages or documents. Close what you do not want to share before you start a task.</p>
 <p>SayFive does not read the content of password fields and does not type into them.</p>
 
-<h2 id="the-providers-you-choose">The providers you choose</h2>
-<p>Your live model hears you. Your working model carries out the tasks. Settings, Privacy always shows which ones are in use. What they do with your data is up to their terms and your agreement with them:</p>
+<h2 id="the-parts-a-provider-can-have">The parts a provider can have</h2>
 <ul>
-<li><a href="https://openai.com/policies/privacy-policy/">OpenAI</a>, also when you sign in with a ChatGPT plan</li>
-<li><a href="https://ai.google.dev/gemini-api/terms">Google Gemini</a></li>
-<li><a href="https://www.anthropic.com/legal/privacy">Anthropic</a></li>
-<li><a href="https://x.ai/legal/privacy-policy">xAI</a></li>
-<li><a href="https://tokenharbor.ai/privacy">TokenHarbor</a></li>
-<li><a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html">DeepSeek</a></li>
-<li><a href="https://openrouter.ai/privacy">OpenRouter</a></li>
-<li><a href="https://legal.mistral.ai/terms/privacy-policy">Mistral</a></li>
-<li><a href="https://groq.com/privacy-policy">Groq</a></li>
-<li><a href="https://platform.moonshot.ai/docs/agreement/userprivacy">Moonshot</a></li>
-<li><a href="https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy">Alibaba Cloud</a></li>
+<li><strong>Live model:</strong> hears you and answers questions.</li>
+<li><strong>Working model:</strong> looks at the screen and carries out the tasks. You can give planning to another model, which then sees the same things.</li>
+<li><strong>Backup:</strong> steps in when the working model is down or at its limit, and can do small checks and sum up web pages. There is none unless you choose one. It then sees what the working model would see.</li>
 </ul>
-<p><strong>Free plans can work differently from paid ones.</strong> Google, for example, says that it may use what you send through the free part of its Gemini API to improve its products, and that people may read it. Do not share anything confidential through a free plan.</p>
-<p>If you saved a TokenHarbor key, TokenHarbor also takes over when your working model is down or at its limit, and does small checks beside a ChatGPT plan. Remove that key to stop this.</p>
-<p>With Ollama or LM Studio the working model runs on your own PC, and your screen is not sent to a company for tasks. Your voice still goes to the live model provider.</p>
+<p>No provider gets anything before it is connected. You connect one by saving its key or signing in. A key that is already on your PC in the usual environment variable of a provider, as developers use them, counts as saved. Settings, Privacy always shows who has which part right now. A model that runs on your own PC sends nothing to a company. Your voice still goes to the live model provider.</p>
+
+<h2 id="live-voice-providers">Live voice providers</h2>
+<p>The live model gets the most personal thing, your voice, so here is what each of these providers says about it. This is our short summary, last checked on December 23, 2026. Their own text is what counts, and it can change.</p>
+
+<h3>Google Gemini Live</h3>
+<p>SayFive connects to the Gemini API with your own key. Google gets your voice while the microphone is on, the text around your work, and a picture of the screen or camera for questions and one-step commands. SayFive does not use Google Search through the API and does not ask Google to keep a conversation so that it can be resumed.</p>
+<ul>
+<li><strong>Free use:</strong> Google uses what is sent and the answers to improve its products and its machine learning. People may read it, after Google has separated it from your account and key. Google asks you not to send sensitive, confidential or personal information this way. Your voice and your screen can easily contain exactly that, so we recommend a key from a paid project.</li>
+<li><strong>Paid use:</strong> Google does not use it to improve its products. It keeps a log for a limited time to find abuse and meet legal duties. Its page on abuse monitoring names 55 days.</li>
+<li><strong>European Economic Area, Switzerland and United Kingdom:</strong> the data rules for paid use also cover free use there. Google allows apps to be offered to people there only with paid use, so connect a key from a paid project if you live there.</li>
+<li><strong>Who may use it:</strong> people who are 18 or older. Google offers the API for professional or business purposes.</li>
+</ul>
+<p>Read more: <a href="https://aistudio.google.com/docs/terms">Gemini API terms</a>, <a href="https://aistudio.google.com/docs/usage-policies">abuse monitoring</a>, <a href="https://policies.google.com/terms/generative-ai/use-policy">prohibited uses</a>, <a href="https://policies.google.com/privacy">Google privacy policy</a>.</p>
+
+<h3>OpenAI Realtime</h3>
+<p>SayFive connects to the OpenAI API with your own key. OpenAI gets your voice while the microphone is on, the text around your work, and a picture of the screen or camera for questions and one-step commands.</p>
+<ul>
+<li>OpenAI does not train its models on what comes through the API unless the owner of the key agrees to it.</li>
+<li>It keeps logs for up to 30 days to find abuse, or longer if the law asks for it.</li>
+</ul>
+<p>Read more: <a href="https://developers.openai.com/api/docs/guides/your-data">your data in the OpenAI API</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI privacy policy</a>.</p>
+
+<h3>xAI Grok Voice</h3>
+<p>SayFive connects to the xAI API with your own key. xAI gets your voice while the microphone is on and the text around your work. It gets no pictures as the live model.</p>
+<ul>
+<li>xAI does not train on what comes through the API without permission.</li>
+<li>It keeps requests and answers encrypted for 30 days to look into abuse, then deletes them. We found no separate rule for voice.</li>
+</ul>
+<p>Read more: <a href="https://docs.grok.com/docs/resources/faq-api/security">security questions for the xAI API</a>, <a href="https://x.ai/legal/privacy-policy">xAI privacy policy</a>.</p>
+
+<h2 id="all-providers">All providers</h2>
+<p>These are the companies SayFive can work with. Only those you connect get anything. What they do with it is up to their terms and your agreement with them.</p>
+<ul>
+<li><a href="https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy">Alibaba Cloud (Qwen)</a></li>
+<li><a href="https://www.anthropic.com/legal/privacy">Anthropic</a></li>
+<li><a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html">DeepSeek</a></li>
+<li><a href="https://policies.google.com/privacy">Google</a></li>
+<li><a href="https://groq.com/privacy-policy">Groq</a></li>
+<li><a href="https://legal.mistral.ai/terms/privacy-policy">Mistral</a></li>
+<li><a href="https://platform.kimi.ai/docs/agreement/userprivacy">Moonshot</a></li>
+<li><a href="https://openai.com/policies/privacy-policy/">OpenAI</a></li>
+<li><a href="https://openrouter.ai/privacy">OpenRouter</a></li>
+<li><a href="https://tokenharbor.ai/privacy">TokenHarbor</a></li>
+<li><a href="https://x.ai/legal/privacy-policy">xAI</a></li>
+</ul>
+<p>You can also enter the address of another service. Then its terms apply.</p>
+<p><strong>Your plan makes a difference.</strong> Free plans and subscriptions for private use often allow a provider to use what you send to improve its models, while paid API access often does not. Many providers let you turn this off in your account there. Look at this before you connect a plan, and do not share anything confidential through a free one.</p>
 
 <h2 id="what-stays-on-your-pc">What stays on your PC</h2>
 <ul>
 <li><strong>Keys and sign-ins</strong> are encrypted by Windows for your account.</li>
 <li><strong>Memory, unfinished tasks and "About you"</strong> are encrypted the same way. An unfinished task can be continued for seven days.</li>
-<li><strong>The activity log</strong> is plain text. It holds what you asked, what SayFive did and text it typed. It holds no sound and no pictures. It is deleted after seven days unless you choose another time, and you can turn it off.</li>
+<li><strong>The activity log</strong> is plain text. It holds what you asked, what SayFive did and text it typed. It holds no sound and no pictures, and anything that looks like a key is taken out. It is deleted after seven days unless you choose another time, and you can turn it off.</li>
 <li><strong>Other settings</strong>, such as your shortcut and the chosen models, are saved as plain text.</li>
 <li><strong>Photos and files</strong> that you ask SayFive to save go to your own folders, such as Pictures and Documents.</li>
 </ul>
@@ -67,7 +103,7 @@
 
 <h2 id="camera-and-faces">Camera and faces</h2>
 <p>For games in front of the camera, SayFive finds where faces are so it can put a name beside them. Windows does this on your PC. SayFive does not recognise who someone is and does not save face data. Names come from what the players say.</p>
-<p>Ask the people around you before you turn on the camera or the microphone.</p>
+<p>The live model hears everyone near the microphone. Ask the people around you before you turn on the camera or the microphone.</p>
 
 <h2 id="deleting-your-data">Deleting your data</h2>
 <ul>
@@ -75,16 +111,19 @@
 <li>Settings, Models removes a key or signs you out.</li>
 <li>When you remove SayFive, the uninstaller asks whether your keys, memory and settings should be deleted too.</li>
 </ul>
-<p>What a provider or website has already received can only be deleted there. SuparvaCode has no copy, so there is nothing for us to look up, export or delete.</p>
+<p>What a provider or website has already received can only be seen, corrected or deleted there, through your account with them. SuparvaCode has no copy, so there is nothing for us to look up, export, delete or sell.</p>
+
+<h2 id="updates">Updates</h2>
+<p>SayFive never looks for updates by itself. When you press "Check now" in Settings, About, it reads one small file with the newest version number from this website. If there is a newer version, it offers to open this website. It does not download or install anything by itself.</p>
 
 <h2 id="permissions-in-windows">Permissions in Windows</h2>
 <p>SayFive uses the microphone when you talk to it and the camera when you open its camera window. It reads the screen and moves the mouse and keyboard to carry out your tasks. It needs no administrator rights.</p>
 
-<h2 id="children">Children</h2>
-<p>SayFive is not made for children under 13. Many AI providers ask for a higher age, and their rule counts.</p>
+<h2 id="age">Age</h2>
+<p>SayFive is made for adults. Some of the providers it works with allow only people who are 18 or older.</p>
 
 <h2 id="this-website">This website</h2>
-<p>This page sets no cookies and has no tracking. It is hosted by GitHub, which may log visits for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+<p>These pages set no cookies and have no tracking. They and the installer are hosted by GitHub, which may log visits and downloads for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
 
 <h2 id="changes-and-questions">Changes and questions</h2>
 <p>When SayFive starts to handle data differently, this page changes with it and gets a new date. <a href="https://github.com/SuparvaCode/sayfive-privacy/commits/main/privacy.html">Every earlier version is on GitHub</a>.</p>
