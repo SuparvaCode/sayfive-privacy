@@ -16,14 +16,14 @@
 <nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ol><li><a href="#what-leaves-your-pc">What leaves your PC</a></li><li><a href="#the-parts-a-provider-can-have">The parts a provider can have</a></li><li><a href="#live-voice-providers">Live voice providers</a></li><li><a href="#all-providers">All providers</a></li><li><a href="#what-stays-on-your-pc">What stays on your PC</a></li><li><a href="#camera-and-faces">Camera and faces</a></li><li><a href="#deleting-your-data">Deleting your data</a></li><li><a href="#updates">Updates</a></li><li><a href="#permissions-in-windows">Permissions in Windows</a></li><li><a href="#age">Age</a></li><li><a href="#this-website">This website</a></li><li><a href="#changes-and-questions">Changes and questions</a></li></ol></nav>
 <article>
 <h1>Privacy policy</h1>
-<p class="date">In effect since <time datetime="2026-12-24">December 24, 2026</time>. Applies to SayFive 5.3 and newer.</p>
+<p class="date">In effect since <time datetime="2026-12-24">December 24, 2026</time>. Applies to SayFive 5.4 and newer.</p>
 <p class="lead">SayFive is a Windows app that listens to you and works your PC. It has no server, no user account, no advertising and no tracking. SuparvaCode, who makes SayFive, does not receive your voice, your screen, your keys or anything you do with it.</p>
 <p>To work, SayFive has to send things to AI providers. You choose them and connect them with your own key or sign-in, and the data goes straight from your PC to them over an encrypted connection. This page says exactly what that is.</p>
 <h2 id="what-leaves-your-pc">What leaves your PC</h2>
 <table>
 <thead><tr><th scope="col">What</th><th scope="col">When</th><th scope="col">Goes to</th></tr></thead>
 <tbody>
-<tr><th scope="row">Your voice</th><td data-name="When">While the microphone is on. With "Keep listening" it stays on until you turn it off. During a task you started by voice it stays on unless you turn off "Listen while working".</td><td data-name="Goes to">Your live model provider</td></tr>
+<tr><th scope="row">Your voice</th><td data-name="When">While the microphone is on. With "Keep listening" it stays on until you turn it off. During a task you started by voice it stays on unless you turn off "Listen while working". In Live mode sound is sent when someone speaks. If you choose Duplex, it is sent without a break while the microphone is on, silence included.</td><td data-name="Goes to">Your live model provider</td></tr>
 <tr><th scope="row">Pictures of your screen</th><td data-name="When">While a task runs, and when you ask about the screen or give a one-step command</td><td data-name="Goes to">Your working model provider. For questions and one-step commands also your live model provider, if its model can see pictures.</td></tr>
 <tr><th scope="row">Text around your work</th><td data-name="When">With each request: names of open windows, buttons and fields, text near your cursor, your last requests, and what you wrote under "About you"</td><td data-name="Goes to">Your live and working model providers</td></tr>
 <tr><th scope="row">Things SayFive remembers</th><td data-name="When">When a saved fact or an earlier result fits the task</td><td data-name="Goes to">Your working model provider</td></tr>
@@ -57,7 +57,8 @@
 </ul>
 <p>Read more: <a href="https://aistudio.google.com/docs/terms">Gemini API terms</a>, <a href="https://aistudio.google.com/docs/usage-policies">abuse monitoring</a>, <a href="https://policies.google.com/terms/generative-ai/use-policy">prohibited uses</a>, <a href="https://policies.google.com/privacy">Google privacy policy</a>.</p>
 
-<h3>OpenAI Realtime</h3>
+<p>Gemini Live Duplex, which you can choose under "How it talks with you", falls under the same terms. It hears everything near the microphone for as long as it is on, so tell the people around you.</p>
+<h3>OpenAI Realtime and GPT-Live</h3>
 <p>SayFive connects to the OpenAI API with your own key. OpenAI gets your voice while the microphone is on, the text around your work, and a picture of the screen or camera for questions and one-step commands.</p>
 <ul>
 <li>OpenAI does not train its models on what comes through the API unless the owner of the key agrees to it.</li>
@@ -72,6 +73,12 @@
 <li>It keeps requests and answers encrypted for 30 days to look into abuse, then deletes them. We found no separate rule for voice.</li>
 </ul>
 <p>Read more: <a href="https://docs.grok.com/docs/resources/faq-api/security">security questions for the xAI API</a>, <a href="https://x.ai/legal/privacy-policy">xAI privacy policy</a>.</p>
+
+<h3>OpenRouter</h3>
+<p>OpenRouter passes your voice and the text around your work on to the company whose voice model you pick. Pictures go along only with models that can see them. The terms of OpenRouter and of that company both apply.</p>
+<p>Read more: <a href="https://openrouter.ai/privacy">OpenRouter privacy policy</a>.</p>
+<h3>An address of your own</h3>
+<p>You can also enter the address of another live voice service. It then gets the same things, and its own terms apply. If it runs on your PC or in your home network, your voice stays there.</p>
 
 <h2 id="all-providers">All providers</h2>
 <p>These are the companies SayFive can work with. Only those you connect get anything. What they do with it is up to their terms and your agreement with them.</p>
